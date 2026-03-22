@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Blog Page</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #f5f7fb;
+      padding: 40px;
+      color: #333;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #222;
+    }
+
+    .blog-card {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      transition: 0.3s ease;
+    }
+
+    .blog-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    }
+
+    .blog-title {
+      font-size: 22px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #1a73e8;
+    }
+
+    .blog-meta {
+      font-size: 14px;
+      color: #777;
+      margin-bottom: 12px;
+    }
+
+    .blog-desc {
+      line-height: 1.6;
+      color: #444;
+    }
+
+    .read-more {
+      display: inline-block;
+      margin-top: 10px;
+      color: #1a73e8;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .read-more:hover {
+      text-decoration: underline;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>My Blog</h1>
+
+    <div class="blog-card">
+      <div class="blog-title">How to Stay Productive as a Developer</div>
+      <div class="blog-meta">By John Doe | March 20, 2026</div>
+      <div class="blog-desc">
+        Productivity is not about working more hours, it's about working smart. In this post, we explore practical techniques developers can use to stay focused, avoid burnout, and deliver high-quality code consistently.
+      </div>
+      <a href="#" class="read-more">Read More →</a>
+    </div>
+
+    <div class="blog-card">
+      <div class="blog-title">Getting Started with Spring Boot</div>
+      <div class="blog-meta">By Jane Smith | March 18, 2026</div>
+      <div class="blog-desc">
+        Spring Boot makes it easy to create production-ready applications. This article walks you through the basics, including project setup, dependencies, and creating your first REST controller.
+      </div>
+      <a href="#" class="read-more">Read More →</a>
+    </div>
+
+    <div class="blog-card">
+      <div class="blog-title">Why Learn React in 2026?</div>
+      <div class="blog-meta">By Alex Brown | March 15, 2026</div>
+      <div class="blog-desc">
+        React continues to dominate frontend development. Learn why React is still relevant, what new features to explore, and how it helps build scalable modern web applications.
+      </div>
+      <a href="#" class="read-more">Read More →</a>
+    </div>
+
+  </div>
+
+</body>
+</html>
